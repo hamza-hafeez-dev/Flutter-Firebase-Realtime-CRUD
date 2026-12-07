@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "405474580051",
+    "firebase_url": "https://fir-check-fd9be-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "fir-check-fd9be",
+    "storage_bucket": "fir-check-fd9be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405474580051:android:f1ca7a358e37e67592d8a6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_check"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXZXhqkyBNiW0cA8bkxMCWMlpzTa0NmCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405474580051:android:09c7e9a8c3f48d2392d8a6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_realtime_db"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXZXhqkyBNiW0cA8bkxMCWMlpzTa0NmCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
